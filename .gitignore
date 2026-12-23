@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+.pytest_cache/
+
+# Nuitka build outputs
+*.build/
+*.dist/
+*.onefile-build/
+vroom.bin
+
+# Local models & user data
+/models/
+*.db
+*.db-wal
+*.db-shm
+.vroom_vault/
